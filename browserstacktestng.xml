@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite>
+<suite name="BrowserStackTestSuite">
+<listeners>
+  <listener class-name="browserStackAutomation.TestListners"/>
+</listeners>
+
+	<test name="LoginTest">
+		<classes>
+			<class name="browserStackAutomation.LoginTest"/>
+			<class name="browserStackAutomation.AddToCartTest"/>
+			<class name="browserStackAutomation.CheckoutTest"/>	
+		</classes>
+	</test>
+</suite> <!--
+Suite -->
+
